@@ -450,12 +450,27 @@
     "category": "Notice",
     "date": "4th November 2026",
     "isoDate": "2026-11-04",
-    "isNew": true,
+    "isNew": false,
     "isPinned": false,
     "links": [
       {
         "label": "Click Here To Download",
         "url": "https://archive.org/download/scte-1st-3rd-5th-semester-regular-examination-programme-november-december-2026/SCTE%201st%2C%203rd%20%26%205th%20Semester%20Regular%20Examination%20Programme%20%E2%80%93%20NovemberDecember%202026.pdf"
+      }
+    ]
+  },
+  {
+    "slNo": 30,
+    "title": "List of Holidays for the year 2027 in the state of  Assam",
+    "category": "Notice",
+    "date": "29th December 2026",
+    "isoDate": "2026-12-29",
+    "isNew": true,
+    "isPinned": false,
+    "links": [
+      {
+        "label": "Click Here To Download",
+        "url": "https://gad.assam.gov.in/sites/default/files/public_utility/Holiday%20List%202027%20Assam_0.pdf"
       }
     ]
   }
